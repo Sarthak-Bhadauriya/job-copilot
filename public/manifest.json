@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "JobCopilot",
+  "version": "1.0.0",
+  "description": "AI-inspired Chrome extension for resume matching, assisted apply, and application tracking.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "JobCopilot",
+    "default_popup": "index.html"
+  }
+}
